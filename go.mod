@@ -1,6 +1,6 @@
 module github.com/mackerelio-labs/mackerel-plugin-snmp-table
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/gosnmp/gosnmp v1.38.0
@@ -14,5 +14,5 @@ require (
 	github.com/alecthomas/participle v0.4.1 // indirect
 	github.com/mackerelio/golib v1.2.1 // indirect
 	github.com/mattn/go-runewidth v0.0.9 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
